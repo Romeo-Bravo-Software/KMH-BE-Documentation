@@ -193,12 +193,12 @@ The documentation follows a consistent structure - each section has:
 ## 🌐 Hosting
 
 This documentation can be hosted on:
-- **GitHub Pages** (Recommended) - See [HOSTING.md](./HOSTING.md) for setup instructions
+- **GitHub Pages** (Recommended) - See [HOSTING.md](docs/HOSTING.md) for setup instructions
 - **Netlify** - Free static site hosting
 - **Vercel** - Fast CDN hosting
 - **Cloudflare Pages** - Free and fast hosting
 
-See [HOSTING.md](./HOSTING.md) for detailed hosting instructions.
+See [HOSTING.md](docs/HOSTING.md) for detailed hosting instructions.
 
 ---
 
