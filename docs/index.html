@@ -3,181 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KnowMyHotel - Developer Training Documentation</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>KnowMyHotel - Backend Developer Documentation</title>
+    <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
     <!-- Sidebar Navigation -->
     <aside class="sidebar" id="sidebar">
         <div class="sidebar-header">
             <h1>📚 KnowMyHotel</h1>
-            <p class="subtitle">Developer Docs</p>
+            <p class="subtitle">Backend Developer Docs</p>
         </div>
         <nav class="sidebar-nav">
             <ul class="nav-list">
-                <!-- Getting Started -->
-                <li class="nav-item">
-                    <button class="nav-toggle" data-section="getting-started">
-                        <span>🚀 Getting Started</span>
-                        <span class="toggle-icon">▼</span>
-                    </button>
-                    <ul class="nav-sublist" data-sublist="getting-started">
-                        <li><a href="#overview" data-target="overview">Project Overview</a></li>
-                        <li><a href="#architecture" data-target="architecture">Architecture</a></li>
-                        <li><a href="#setup" data-target="setup">Setup & Installation</a></li>
-                        <li><a href="#tech-stack" data-target="tech-stack">Tech Stack</a></li>
-                    </ul>
-                </li>
-
-                <!-- Project Structure -->
-                <li class="nav-item">
-                    <button class="nav-toggle" data-section="structure">
-                        <span>📁 Project Structure</span>
-                        <span class="toggle-icon">▼</span>
-                    </button>
-                    <ul class="nav-sublist" data-sublist="structure">
-                        <li><a href="#folder-structure" data-target="folder-structure">Folder Structure</a></li>
-                        <li><a href="#file-organization" data-target="file-organization">File Organization</a></li>
-                    </ul>
-                </li>
-
-                <!-- Pages -->
-                <li class="nav-item">
-                    <button class="nav-toggle" data-section="pages">
-                        <span>📄 Pages</span>
-                        <span class="toggle-icon">▼</span>
-                    </button>
-                    <ul class="nav-sublist" data-sublist="pages">
-                        <li><a href="#pages-overview" data-target="pages-overview">Pages Overview</a></li>
-                        <li><a href="#auth-pages" data-target="auth-pages">Authentication Pages</a></li>
-                        <li><a href="#dashboard-pages" data-target="dashboard-pages">Dashboard Pages</a></li>
-                        <li><a href="#report-pages" data-target="report-pages">Report Pages</a></li>
-                        <li><a href="#pricing-pages" data-target="pricing-pages">Pricing Pages</a></li>
-                        <li><a href="#marketing-pages" data-target="marketing-pages">Marketing Pages</a></li>
-                        <li><a href="#other-pages" data-target="other-pages">Other Pages</a></li>
-                    </ul>
-                </li>
-
-                <!-- Components -->
-                <li class="nav-item">
-                    <button class="nav-toggle" data-section="components">
-                        <span>🧩 Components</span>
-                        <span class="toggle-icon">▼</span>
-                    </button>
-                    <ul class="nav-sublist" data-sublist="components">
-                        <li><a href="#components-overview" data-target="components-overview">Components Overview</a></li>
-                        <li><a href="#ui-components" data-target="ui-components">UI Components</a></li>
-                        <li><a href="#dashboard-components" data-target="dashboard-components">Dashboard Components</a></li>
-                        <li><a href="#chat-components" data-target="chat-components">Chat Components</a></li>
-                        <li><a href="#onboarding-components" data-target="onboarding-components">Onboarding Components</a></li>
-                        <li><a href="#pricing-components" data-target="pricing-components">Pricing Components</a></li>
-                        <li><a href="#ai-insights-components" data-target="ai-insights-components">AI Insights Components</a></li>
-                        <li><a href="#magicui-components" data-target="magicui-components">MagicUI Components</a></li>
-                        <li><a href="#other-components" data-target="other-components">Other Components</a></li>
-                    </ul>
-                </li>
-
-                <!-- Services -->
-                <li class="nav-item">
-                    <button class="nav-toggle" data-section="services">
-                        <span>🔌 API Services</span>
-                        <span class="toggle-icon">▼</span>
-                    </button>
-                    <ul class="nav-sublist" data-sublist="services">
-                        <li><a href="#services-overview" data-target="services-overview">Services Overview</a></li>
-                        <li><a href="#auth-service" data-target="auth-service">Auth Service</a></li>
-                        <li><a href="#property-service" data-target="property-service">Property Service</a></li>
-                        <li><a href="#dashboard-service" data-target="dashboard-service">Dashboard Service</a></li>
-                        <li><a href="#report-service" data-target="report-service">Report Service</a></li>
-                        <li><a href="#chat-service" data-target="chat-service">Chat Service</a></li>
-                        <li><a href="#pricing-services" data-target="pricing-services">Pricing Services</a></li>
-                        <li><a href="#other-services" data-target="other-services">Other Services</a></li>
-                        <li><a href="#api-client" data-target="api-client">API Client</a></li>
-                    </ul>
-                </li>
-
-                <!-- Contexts -->
-                <li class="nav-item">
-                    <button class="nav-toggle" data-section="contexts">
-                        <span>🌐 Contexts</span>
-                        <span class="toggle-icon">▼</span>
-                    </button>
-                    <ul class="nav-sublist" data-sublist="contexts">
-                        <li><a href="#contexts-overview" data-target="contexts-overview">Contexts Overview</a></li>
-                        <li><a href="#auth-context" data-target="auth-context">Auth Context</a></li>
-                        <li><a href="#property-context" data-target="property-context">Property Context</a></li>
-                        <li><a href="#pricing-context" data-target="pricing-context">Pricing Context</a></li>
-                    </ul>
-                </li>
-
-                <!-- Routing -->
-                <li class="nav-item">
-                    <button class="nav-toggle" data-section="routing">
-                        <span>🛣️ Routing</span>
-                        <span class="toggle-icon">▼</span>
-                    </button>
-                    <ul class="nav-sublist" data-sublist="routing">
-                        <li><a href="#routing-overview" data-target="routing-overview">Routing Overview</a></li>
-                        <li><a href="#route-config" data-target="route-config">Route Configuration</a></li>
-                        <li><a href="#protected-routes" data-target="protected-routes">Protected Routes</a></li>
-                    </ul>
-                </li>
-
-                <!-- Types -->
-                <li class="nav-item">
-                    <button class="nav-toggle" data-section="types">
-                        <span>📝 Types</span>
-                        <span class="toggle-icon">▼</span>
-                    </button>
-                    <ul class="nav-sublist" data-sublist="types">
-                        <li><a href="#types-overview" data-target="types-overview">Types Overview</a></li>
-                        <li><a href="#chat-types" data-target="chat-types">Chat Types</a></li>
-                        <li><a href="#pricing-types" data-target="pricing-types">Pricing Types</a></li>
-                        <li><a href="#socket-types" data-target="socket-types">Socket Types</a></li>
-                    </ul>
-                </li>
-
-                <!-- Utilities -->
-                <li class="nav-item">
-                    <button class="nav-toggle" data-section="utilities">
-                        <span>🛠️ Utilities</span>
-                        <span class="toggle-icon">▼</span>
-                    </button>
-                    <ul class="nav-sublist" data-sublist="utilities">
-                        <li><a href="#utilities-overview" data-target="utilities-overview">Utilities Overview</a></li>
-                        <li><a href="#excel-generator" data-target="excel-generator">Excel Generator</a></li>
-                        <li><a href="#notifications" data-target="notifications">Notifications</a></li>
-                        <li><a href="#lib-utils" data-target="lib-utils">Lib Utils</a></li>
-                    </ul>
-                </li>
-
-                <!-- Styling -->
-                <li class="nav-item">
-                    <button class="nav-toggle" data-section="styling">
-                        <span>🎨 Styling</span>
-                        <span class="toggle-icon">▼</span>
-                    </button>
-                    <ul class="nav-sublist" data-sublist="styling">
-                        <li><a href="#styling-overview" data-target="styling-overview">Styling Overview</a></li>
-                        <li><a href="#tailwind-config" data-target="tailwind-config">Tailwind Config</a></li>
-                        <li><a href="#css-structure" data-target="css-structure">CSS Structure</a></li>
-                    </ul>
-                </li>
-
-                <!-- Best Practices -->
-                <li class="nav-item">
-                    <button class="nav-toggle" data-section="best-practices">
-                        <span>✨ Best Practices</span>
-                        <span class="toggle-icon">▼</span>
-                    </button>
-                    <ul class="nav-sublist" data-sublist="best-practices">
-                        <li><a href="#coding-standards" data-target="coding-standards">Coding Standards</a></li>
-                        <li><a href="#component-patterns" data-target="component-patterns">Component Patterns</a></li>
-                        <li><a href="#error-handling" data-target="error-handling">Error Handling</a></li>
-                        <li><a href="#performance" data-target="performance">Performance</a></li>
-                    </ul>
-                </li>
-
                 <!-- Backend Getting Started -->
                 <li class="nav-item">
                     <button class="nav-toggle" data-section="backend-getting-started">
@@ -219,6 +56,7 @@
                         <li><a href="#agent-routes" data-target="agent-routes">Agent Routes</a></li>
                         <li><a href="#dynamic-rate-routes" data-target="dynamic-rate-routes">Dynamic Rate Routes</a></li>
                         <li><a href="#compset-routes" data-target="compset-routes">Compset Routes</a></li>
+                        <li><a href="#social-media-routes" data-target="social-media-routes">Social Media Routes</a></li>
                         <li><a href="#setting-routes" data-target="setting-routes">Setting Routes</a></li>
                         <li><a href="#internal-routes" data-target="internal-routes">Internal Routes</a></li>
                     </ul>
@@ -239,6 +77,7 @@
                         <li><a href="#agent-controllers" data-target="agent-controllers">Agent Controllers</a></li>
                         <li><a href="#dynamic-rate-controllers" data-target="dynamic-rate-controllers">Dynamic Rate Controllers</a></li>
                         <li><a href="#compset-controllers" data-target="compset-controllers">Compset Controllers</a></li>
+                        <li><a href="#social-media-controllers" data-target="social-media-controllers">Social Media Controllers</a></li>
                         <li><a href="#scheduler-controllers" data-target="scheduler-controllers">Scheduler Controllers</a></li>
                     </ul>
                 </li>
@@ -256,6 +95,7 @@
                         <li><a href="#reservation-model" data-target="reservation-model">Reservation Model</a></li>
                         <li><a href="#dynamic-rate-models" data-target="dynamic-rate-models">Dynamic Rate Models</a></li>
                         <li><a href="#ota-models" data-target="ota-models">OTA Models</a></li>
+                        <li><a href="#social-media-models" data-target="social-media-models">Social Media Models</a></li>
                         <li><a href="#other-models" data-target="other-models">Other Models</a></li>
                     </ul>
                 </li>
@@ -305,1226 +145,8 @@
     <!-- Main Content -->
     <main class="main-content">
         <div class="content-wrapper">
-            <!-- Getting Started Section -->
-            <section id="overview" class="content-section">
-                <h1>Project Overview</h1>
-                <p><strong>KnowMyHotel</strong> is a comprehensive LLM-powered revenue management platform for hotels. It provides conversational AI insights, automated rate recommendations, comprehensive reporting, competitor analysis, and team collaboration features.</p>
-                
-                <h2>Key Features</h2>
-                <ul>
-                    <li><strong>AI Revenue Manager:</strong> Conversational interface for revenue insights</li>
-                    <li><strong>Dynamic Pricing:</strong> Automated rate optimization with multiple rule types</li>
-                    <li><strong>Comprehensive Reports:</strong> Pace, Pickup, Revenue Deck, Month-End, Parity, Segment/Source, Year-End, Weekly Performance</li>
-                    <li><strong>Competitor Analysis:</strong> Real-time compset tracking and market intelligence</li>
-                    <li><strong>Team Collaboration:</strong> Multi-user access with role-based permissions</li>
-                    <li><strong>Data Upload:</strong> Channel manager integration and data ingestion</li>
-                    <li><strong>Performance Goals:</strong> KPI tracking and goal management</li>
-                    <li><strong>Notifications:</strong> Real-time alerts and system notifications</li>
-                </ul>
-            </section>
-
-            <section id="architecture" class="content-section">
-                <h1>Architecture</h1>
-                <h2>Application Structure</h2>
-                <p>The application follows a modern React architecture with:</p>
-                <ul>
-                    <li><strong>Frontend:</strong> React 18 with TypeScript, Vite build tool</li>
-                    <li><strong>State Management:</strong> React Context API (AuthContext, PropertyContext, PricingContext)</li>
-                    <li><strong>Routing:</strong> React Router v7 with protected routes</li>
-                    <li><strong>Styling:</strong> TailwindCSS with custom components</li>
-                    <li><strong>API Communication:</strong> Axios-based API client with authentication</li>
-                    <li><strong>Real-time:</strong> Socket.io for live updates</li>
-                </ul>
-
-                <h2>Data Flow</h2>
-                <pre><code>User Action → Component → Service → API Client → Backend API
-                ↓
-            Response → Service → Context → Component → UI Update</code></pre>
-            </section>
-
-            <section id="setup" class="content-section">
-                <h1>Setup & Installation</h1>
-                <h2>Prerequisites</h2>
-                <ul>
-                    <li>Node.js 18+ and npm/yarn</li>
-                    <li>Git</li>
-                    <li>Code editor (VS Code recommended)</li>
-                </ul>
-
-                <h2>Installation Steps</h2>
-                <ol>
-                    <li><strong>Clone the repository:</strong>
-                        <pre><code>git clone [repository-url]
-cd knowmyhotel</code></pre>
-                    </li>
-                    <li><strong>Install dependencies:</strong>
-                        <pre><code>npm install</code></pre>
-                    </li>
-                    <li><strong>Environment Variables:</strong>
-                        <p>Create a <code>.env</code> file in the root directory:</p>
-                        <pre><code>VITE_API_BASE_URL=http://localhost:5001/api</code></pre>
-                    </li>
-                    <li><strong>Run development server:</strong>
-                        <pre><code>npm run dev</code></pre>
-                    </li>
-                    <li><strong>Build for production:</strong>
-                        <pre><code>npm run build</code></pre>
-                    </li>
-                </ol>
-            </section>
-
-            <section id="tech-stack" class="content-section">
-                <h1>Tech Stack</h1>
-                <h2>Core Technologies</h2>
-                <ul>
-                    <li><strong>React 18.2.0:</strong> UI library</li>
-                    <li><strong>TypeScript 5.5.3:</strong> Type safety</li>
-                    <li><strong>Vite 5.4.2:</strong> Build tool and dev server</li>
-                    <li><strong>React Router 7.6.0:</strong> Routing</li>
-                    <li><strong>TailwindCSS 3.3.3:</strong> Styling</li>
-                </ul>
-
-                <h2>Key Libraries</h2>
-                <ul>
-                    <li><strong>Framer Motion 11.18.2:</strong> Animations</li>
-                    <li><strong>Axios 1.10.0:</strong> HTTP client</li>
-                    <li><strong>Socket.io Client 4.8.1:</strong> Real-time communication</li>
-                    <li><strong>React ApexCharts 1.7.0:</strong> Charts and graphs</li>
-                    <li><strong>Date-fns 2.30.0:</strong> Date manipulation</li>
-                    <li><strong>XLSX 0.18.5:</strong> Excel file generation</li>
-                    <li><strong>jsPDF 3.0.1:</strong> PDF generation</li>
-                    <li><strong>Lucide React 0.511.0:</strong> Icons</li>
-                </ul>
-
-                <h2>UI Component Libraries</h2>
-                <ul>
-                    <li><strong>Radix UI:</strong> Accessible component primitives (Dialog, Popover, Select, Toggle, Tooltip)</li>
-                    <li><strong>Shadcn UI:</strong> Custom component library built on Radix</li>
-                </ul>
-            </section>
-
-            <!-- Project Structure Section -->
-            <section id="folder-structure" class="content-section">
-                <h1>Folder Structure</h1>
-                <pre><code>knowmyhotel/
-├── src/
-│   ├── api/
-│   │   ├── services/          # API service layer
-│   │   └── utils/             # API utilities (apiClient)
-│   ├── components/            # React components
-│   │   ├── ai-insights/       # AI insights components
-│   │   ├── chat/              # Chat interface components
-│   │   ├── dashboard/         # Dashboard-specific components
-│   │   ├── magicui/           # Magic UI components
-│   │   ├── onboarding/        # Onboarding flow components
-│   │   ├── pricing/           # Pricing rule components
-│   │   ├── reports/           # Report components
-│   │   └── ui/                # Reusable UI components
-│   ├── contexts/              # React contexts
-│   ├── lib/                   # Utility libraries
-│   ├── pages/                 # Page components
-│   │   ├── dashboard/         # Dashboard pages
-│   │   ├── marketing/         # Marketing pages
-│   │   ├── pricing/           # Pricing pages
-│   │   └── reports/           # Report pages
-│   ├── types/                 # TypeScript type definitions
-│   ├── utils/                 # Utility functions
-│   ├── main.tsx               # Application entry point
-│   ├── router.tsx             # Route configuration
-│   └── style.css              # Global styles
-├── public/                    # Static assets
-├── package.json               # Dependencies
-├── tsconfig.json              # TypeScript config
-├── vite.config.ts             # Vite configuration
-└── tailwind.config.js         # Tailwind configuration</code></pre>
-            </section>
-
-            <section id="file-organization" class="content-section">
-                <h1>File Organization</h1>
-                <h2>Naming Conventions</h2>
-                <ul>
-                    <li><strong>Components:</strong> PascalCase (e.g., `Dashboard.tsx`, `MetricsGrid.tsx`)</li>
-                    <li><strong>Services:</strong> camelCase with Service suffix (e.g., `authService.ts`, `propertyService.ts`)</li>
-                    <li><strong>Types:</strong> camelCase (e.g., `chat.ts`, `pricing.ts`)</li>
-                    <li><strong>Utils:</strong> camelCase (e.g., `excelGenerator.ts`, `notifications.mock.ts`)</li>
-                    <li><strong>Contexts:</strong> PascalCase with Context suffix (e.g., `AuthContext.tsx`)</li>
-                </ul>
-
-                <h2>Component Structure</h2>
-                <p>Each component typically follows this structure:</p>
-                <pre><code>// Imports
-import React from 'react';
-import { ... } from '@/components/...';
-
-// Types/Interfaces
-interface ComponentProps {
-  // props
-}
-
-// Component
-export const Component: React.FC<ComponentProps> = ({ ... }) => {
-  // State, hooks, handlers
-  return (
-    // JSX
-  );
-};
-
-export default Component;</code></pre>
-            </section>
-
-            <!-- Pages Section -->
-            <section id="pages-overview" class="content-section">
-                <h1>Pages Overview</h1>
-                <p>Pages are the top-level route components that represent different views in the application. They are organized by feature area.</p>
-                
-                <h2>Page Categories</h2>
-                <ul>
-                    <li><strong>Authentication:</strong> Login, SignUp</li>
-                    <li><strong>Dashboard:</strong> Main dashboard, Chat interface</li>
-                    <li><strong>Reports:</strong> Various analytical reports</li>
-                    <li><strong>Pricing:</strong> Pricing dashboard, rule builder, calendar, AI pricing</li>
-                    <li><strong>Marketing:</strong> Public-facing pages (About, Features, Pricing, Contact, etc.)</li>
-                    <li><strong>Settings:</strong> User settings, team access, notifications, performance goals</li>
-                </ul>
-            </section>
-
-            <section id="auth-pages" class="content-section">
-                <h1>Authentication Pages</h1>
-                
-                <h2>Login.tsx</h2>
-                <p><strong>Location:</strong> <code>src/pages/Login.tsx</code></p>
-                <p><strong>Route:</strong> <code>/login</code></p>
-                <p><strong>Description:</strong> User login page with email and password authentication.</p>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Email/password login form</li>
-                    <li>Error handling and validation</li>
-                    <li>Redirects to dashboard on success</li>
-                    <li>Uses AuthService for authentication</li>
-                </ul>
-
-                <h2>SignUp.tsx</h2>
-                <p><strong>Location:</strong> <code>src/pages/SignUp.tsx</code></p>
-                <p><strong>Route:</strong> <code>/signup</code></p>
-                <p><strong>Description:</strong> New user registration page.</p>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>User registration form (name, email, phone, password)</li>
-                    <li>Form validation</li>
-                    <li>Redirects to onboarding after signup</li>
-                </ul>
-            </section>
-
-            <section id="dashboard-pages" class="content-section">
-                <h1>Dashboard Pages</h1>
-                
-                <h2>Dashboard.tsx</h2>
-                <p><strong>Location:</strong> <code>src/pages/Dashboard.tsx</code></p>
-                <p><strong>Route:</strong> <code>/dashboard</code></p>
-                <p><strong>Description:</strong> Main dashboard page showing overview metrics, AI action plan, revenue performance, and compset data.</p>
-                <p><strong>Components Used:</strong></p>
-                <ul>
-                    <li>Sidebar - Navigation menu</li>
-                    <li>StickyHeader - Top header with property selector</li>
-                    <li>MetricsGrid - Today's overview metrics</li>
-                    <li>AIActionPlan - AI-generated action items</li>
-                    <li>RevenuePerformance - Revenue charts</li>
-                    <li>PickupTrendCalendar - Booking trends</li>
-                    <li>CompsetOverview - Competitor overview</li>
-                    <li>CompsetHotels - Competitor hotel list</li>
-                    <li>AnimatedAIChat - Quick AI chat interface</li>
-                    <li>AlertBar - System alerts</li>
-                </ul>
-
-                <h2>ChatPage ([chatID].tsx)</h2>
-                <p><strong>Location:</strong> <code>src/pages/dashboard/chat/[chatID].tsx</code></p>
-                <p><strong>Route:</strong> <code>/dashboard/chat/:chatID</code> or <code>/dashboard/chat/new</code></p>
-                <p><strong>Description:</strong> Full-screen AI chat interface for conversational revenue management.</p>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Real-time message exchange with AI</li>
-                    <li>Chat history with pagination</li>
-                    <li>Message suggestions parsing</li>
-                    <li>Socket.io integration for live updates</li>
-                    <li>Chat sidebar for conversation list</li>
-                </ul>
-            </section>
-
-            <section id="report-pages" class="content-section">
-                <h1>Report Pages</h1>
-                <p>All report pages are located in <code>src/pages/reports/</code> and follow similar patterns with date selection, data fetching, and export capabilities.</p>
-
-                <h2>PickupReport.tsx</h2>
-                <p><strong>Route:</strong> <code>/reports/pickup</code> or <code>/reports/pickup/:hotelId/:selectedDate</code> (public)</p>
-                <p><strong>Description:</strong> Daily pickup report showing booking trends, channel performance, and revenue analysis.</p>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Date picker for report date</li>
-                    <li>Pickup summary cards (Today's pickup, revenue, ADR, month totals)</li>
-                    <li>Channel performance table</li>
-                    <li>Actual vs BOB data breakdown</li>
-                    <li>Revenue analysis charts</li>
-                    <li>Next month forecast</li>
-                    <li>PDF and Excel export</li>
-                    <li>Public sharing mode (no auth required)</li>
-                </ul>
-
-                <h2>PaceReport.tsx</h2>
-                <p><strong>Route:</strong> <code>/reports/pace</code></p>
-                <p><strong>Description:</strong> Pace report comparing current booking pace against historical data.</p>
-
-                <h2>RevenueDeck.tsx</h2>
-                <p><strong>Route:</strong> <code>/reports/revenue</code></p>
-                <p><strong>Description:</strong> Comprehensive revenue analysis deck with multiple metrics and visualizations.</p>
-
-                <h2>MonthEndSummary.tsx</h2>
-                <p><strong>Route:</strong> <code>/reports/month-end</code></p>
-                <p><strong>Description:</strong> Monthly performance summary report.</p>
-
-                <h2>ParityReport.tsx</h2>
-                <p><strong>Route:</strong> <code>/reports/parity</code></p>
-                <p><strong>Description:</strong> Rate parity analysis across different channels.</p>
-
-                <h2>SegmentSourceReports.tsx</h2>
-                <p><strong>Route:</strong> <code>/reports/segments</code></p>
-                <p><strong>Description:</strong> Segment and source-based performance analysis.</p>
-
-                <h2>YearEndReport.tsx</h2>
-                <p><strong>Route:</strong> <code>/reports/year-end</code></p>
-                <p><strong>Description:</strong> Annual performance summary and analysis.</p>
-
-                <h2>WeeklyPerformanceReport.tsx</h2>
-                <p><strong>Route:</strong> <code>/reports/weekly-performance</code></p>
-                <p><strong>Description:</strong> Weekly performance metrics and trends.</p>
-
-                <h2>AIInsights.tsx</h2>
-                <p><strong>Route:</strong> <code>/insights</code></p>
-                <p><strong>Description:</strong> AI-powered insights and recommendations page.</p>
-                <p><strong>Components:</strong></p>
-                <ul>
-                    <li>AIInsightsHero - Hero section</li>
-                    <li>InteractiveMetricsDashboard - Metrics visualization</li>
-                    <li>InteractiveActionPlan - Actionable recommendations</li>
-                </ul>
-
-                <h2>CompsetMarket.tsx</h2>
-                <p><strong>Route:</strong> <code>/compset-market</code></p>
-                <p><strong>Description:</strong> Competitor set and market analysis page.</p>
-            </section>
-
-            <section id="pricing-pages" class="content-section">
-                <h1>Pricing Pages</h1>
-                
-                <h2>PricingDashboard.tsx</h2>
-                <p><strong>Location:</strong> <code>src/pages/pricing/PricingDashboard.tsx</code></p>
-                <p><strong>Route:</strong> <code>/pricing</code></p>
-                <p><strong>Description:</strong> Main pricing dashboard showing all pricing rules, statistics, and quick actions.</p>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Rules overview with statistics (total, active, inactive)</li>
-                    <li>Rules list with status indicators</li>
-                    <li>Create new rule button</li>
-                    <li>Edit and delete rule actions</li>
-                    <li>Rule type filtering</li>
-                </ul>
-
-                <h2>RuleTypeSelection.tsx</h2>
-                <p><strong>Route:</strong> <code>/pricing/rules/create</code></p>
-                <p><strong>Description:</strong> Rule type selection page before creating a new pricing rule.</p>
-                <p><strong>Rule Types:</strong></p>
-                <ul>
-                    <li>Occupancy-Based</li>
-                    <li>Time-Based (Day of Week)</li>
-                    <li>Demand-Based</li>
-                    <li>Length of Stay</li>
-                    <li>Competitive</li>
-                    <li>Seasonal</li>
-                </ul>
-
-                <h2>RuleBuilder.tsx</h2>
-                <p><strong>Route:</strong> <code>/pricing/rules/builder?type=...</code></p>
-                <p><strong>Description:</strong> Multi-step form for creating or editing pricing rules.</p>
-                <p><strong>Steps:</strong></p>
-                <ol>
-                    <li>Basic Information (name, description, priority, status)</li>
-                    <li>Rate Range (min, base, max rates)</li>
-                    <li>Rule-Specific Conditions (varies by rule type)</li>
-                    <li>Review and Save</li>
-                </ol>
-                <p><strong>Components Used:</strong></p>
-                <ul>
-                    <li>OccupancyBasedConfig</li>
-                    <li>TimeBasedConfig</li>
-                    <li>LengthOfStayConfig</li>
-                    <li>DemandBasedConfig</li>
-                    <li>CompetitiveConfig</li>
-                    <li>SeasonalConfig</li>
-                </ul>
-
-                <h2>PricingCalendar.tsx</h2>
-                <p><strong>Route:</strong> <code>/pricing/calendar</code></p>
-                <p><strong>Description:</strong> Calendar view for managing pricing rules across dates.</p>
-
-                <h2>AIPricing.tsx</h2>
-                <p><strong>Route:</strong> <code>/pricing/ai</code></p>
-                <p><strong>Description:</strong> AI-powered pricing suggestions and recommendations.</p>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Date range selection</li>
-                    <li>AI rate suggestions with confidence scores</li>
-                    <li>Rate adjustment interface</li>
-                    <li>Excel export functionality</li>
-                </ul>
-            </section>
-
-            <section id="marketing-pages" class="content-section">
-                <h1>Marketing Pages</h1>
-                <p>All marketing pages are located in <code>src/pages/marketing/</code> and are public-facing (no authentication required).</p>
-
-                <h2>Home.tsx</h2>
-                <p><strong>Route:</strong> <code>/</code></p>
-                <p><strong>Components:</strong></p>
-                <ul>
-                    <li>LandingHeader</li>
-                    <li>HeroSection</li>
-                    <li>NextHeroSection</li>
-                    <li>FeatureSection</li>
-                    <li>TestimonialsSection</li>
-                    <li>PricingPreviewSection</li>
-                    <li>FAQSection</li>
-                    <li>Footer</li>
-                </ul>
-
-                <h2>Other Marketing Pages</h2>
-                <ul>
-                    <li><strong>About.tsx</strong> - <code>/about</code> - Company information</li>
-                    <li><strong>Features.tsx</strong> - <code>/features</code> - Feature showcase</li>
-                    <li><strong>Pricing.tsx</strong> - <code>/pricing-page</code> - Pricing plans</li>
-                    <li><strong>CompsetAnalysis.tsx</strong> - <code>/compset-analysis</code> - Competitor analysis feature</li>
-                    <li><strong>Contact.tsx</strong> - <code>/contact</code> - Contact information</li>
-                    <li><strong>Help.tsx</strong> - <code>/help</code> - Help and support</li>
-                    <li><strong>Docs.tsx</strong> - <code>/docs</code> - Documentation</li>
-                    <li><strong>Status.tsx</strong> - <code>/status</code> - System status</li>
-                    <li><strong>TermsConditions.tsx</strong> - <code>/terms-conditions</code> - Terms and conditions</li>
-                    <li><strong>Privacy.tsx</strong> - <code>/privacy</code> - Privacy policy</li>
-                    <li><strong>CancellationRefunds.tsx</strong> - <code>/cancellation-refunds</code> - Cancellation policy</li>
-                </ul>
-            </section>
-
-            <section id="other-pages" class="content-section">
-                <h1>Other Pages</h1>
-                
-                <h2>Onboarding.tsx</h2>
-                <p><strong>Route:</strong> <code>/onboarding</code></p>
-                <p><strong>Description:</strong> Multi-step onboarding flow for new users to set up their hotel property.</p>
-                <p><strong>Steps:</strong></p>
-                <ol>
-                    <li>HotelProfileStep - Basic hotel information</li>
-                    <li>HotelAddressStep - Address and location</li>
-                    <li>DataSourceStep - Channel manager selection</li>
-                    <li>TeamAccessStep - Team member invitation</li>
-                    <li>CompsetSetupStep - Competitor set configuration</li>
-                    <li>InsightPreferencesStep - AI insight preferences</li>
-                    <li>PerformanceGoalsStep - Performance targets</li>
-                    <li>SetupCompleteStep - Completion confirmation</li>
-                </ol>
-
-                <h2>Settings.tsx</h2>
-                <p><strong>Route:</strong> <code>/settings</code></p>
-                <p><strong>Description:</strong> Comprehensive settings page for property configuration.</p>
-                <p><strong>Sections:</strong></p>
-                <ul>
-                    <li>Hotel Profile - Name, type, rooms, star rating, use cases</li>
-                    <li>Hotel Address - Full address with map integration</li>
-                    <li>Platform Links - OTA and social media links</li>
-                    <li>Business Goals - Revenue targets and KPIs</li>
-                </ul>
-
-                <h2>TeamAccess.tsx</h2>
-                <p><strong>Route:</strong> <code>/team</code></p>
-                <p><strong>Description:</strong> Team member management page.</p>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Add team members with roles</li>
-                    <li>View team member list</li>
-                    <li>Search and filter by role</li>
-                    <li>Role-based permissions (Owner, Revenue Manager, Sales, Front Office)</li>
-                </ul>
-
-                <h2>DataUpload.tsx</h2>
-                <p><strong>Route:</strong> <code>/data-upload</code></p>
-                <p><strong>Description:</strong> Data upload interface for channel manager data.</p>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Channel manager selection</li>
-                    <li>Template download</li>
-                    <li>File upload (drag & drop)</li>
-                    <li>Data mapping and validation</li>
-                    <li>Upload progress tracking</li>
-                </ul>
-
-                <h2>PerformanceGoals.tsx</h2>
-                <p><strong>Route:</strong> <code>/performance-goals</code></p>
-                <p><strong>Description:</strong> Performance goals tracking and KPI monitoring.</p>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Date range selection</li>
-                    <li>Performance metrics by category (Revenue, Occupancy, Operations)</li>
-                    <li>AI-generated insights and recommendations</li>
-                    <li>Progress tracking with visual indicators</li>
-                </ul>
-
-                <h2>Notifications.tsx</h2>
-                <p><strong>Route:</strong> <code>/notifications</code></p>
-                <p><strong>Description:</strong> Notification center for system alerts and updates.</p>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Notification list with categories</li>
-                    <li>Search and filter functionality</li>
-                    <li>Mark as read/unread</li>
-                    <li>Notification statistics</li>
-                </ul>
-
-                <h2>ErrorPage.tsx</h2>
-                <p><strong>Route:</strong> Error boundary fallback</p>
-                <p><strong>Description:</strong> Error page displayed when route errors occur.</p>
-            </section>
-
-            <!-- Components Section -->
-            <section id="components-overview" class="content-section">
-                <h1>Components Overview</h1>
-                <p>Components are reusable React components organized by feature area. They follow a consistent structure and use TypeScript for type safety.</p>
-                <p><strong>Component Organization:</strong></p>
-                <ul>
-                    <li><code>ui/</code> - Reusable UI primitives (buttons, cards, inputs, etc.)</li>
-                    <li><code>dashboard/</code> - Dashboard-specific components</li>
-                    <li><code>chat/</code> - Chat interface components</li>
-                    <li><code>onboarding/</code> - Onboarding flow components</li>
-                    <li><code>pricing/</code> - Pricing rule configuration components</li>
-                    <li><code>ai-insights/</code> - AI insights visualization components</li>
-                    <li><code>magicui/</code> - Advanced UI components (animations, effects)</li>
-                    <li><code>reports/</code> - Report-specific components</li>
-                </ul>
-            </section>
-
-            <section id="ui-components" class="content-section">
-                <h1>UI Components</h1>
-                <p>Located in <code>src/components/ui/</code>. These are base components built on Radix UI primitives and styled with TailwindCSS.</p>
-                
-                <h2>Core UI Components</h2>
-                <ul>
-                    <li><strong>button.tsx</strong> - Button component with variants (default, outline, ghost, destructive)</li>
-                    <li><strong>card.tsx</strong> - Card container component</li>
-                    <li><strong>input.tsx</strong> - Text input component</li>
-                    <li><strong>textarea.tsx</strong> - Textarea component</li>
-                    <li><strong>select.tsx</strong> - Select dropdown component (Radix UI)</li>
-                    <li><strong>dialog.tsx</strong> - Modal dialog component (Radix UI)</li>
-                    <li><strong>popover.tsx</strong> - Popover component (Radix UI)</li>
-                    <li><strong>tooltip.tsx</strong> - Tooltip component (Radix UI)</li>
-                    <li><strong>badge.tsx</strong> - Badge/tag component</li>
-                    <li><strong>calendar.tsx</strong> - Calendar date picker</li>
-                    <li><strong>progress.tsx</strong> - Progress bar component</li>
-                    <li><strong>toast.tsx</strong> - Toast notification system</li>
-                    <li><strong>toggle.tsx</strong> - Toggle switch component</li>
-                    <li><strong>toggle-group.tsx</strong> - Toggle group component</li>
-                    <li><strong>sparkles.tsx</strong> - Sparkle animation effect</li>
-                    <li><strong>cover.tsx</strong> - Cover/overlay component</li>
-                </ul>
-
-                <h2>Usage Example</h2>
-                <pre><code>import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-
-&lt;Card&gt;
-  &lt;CardHeader&gt;
-    &lt;CardTitle&gt;Title&lt;/CardTitle&gt;
-  &lt;/CardHeader&gt;
-  &lt;CardContent&gt;
-    &lt;Button variant="default"&gt;Click Me&lt;/Button&gt;
-  &lt;/CardContent&gt;
-&lt;/Card&gt;</code></pre>
-            </section>
-
-            <section id="dashboard-components" class="content-section">
-                <h1>Dashboard Components</h1>
-                <p>Located in <code>src/components/dashboard/</code>. Components specific to the dashboard view.</p>
-                
-                <h2>Key Components</h2>
-                <ul>
-                    <li><strong>Sidebar.tsx</strong> - Main navigation sidebar with expandable menus</li>
-                    <li><strong>StickyHeader.tsx</strong> - Fixed top header with property selector</li>
-                    <li><strong>MetricsGrid.tsx</strong> - Grid of today's overview metrics (Revenue, Occupancy, ADR, RevPAR, Room Nights, Cancellations)</li>
-                    <li><strong>AIActionPlan.tsx</strong> - AI-generated action plan with priority cards</li>
-                    <li><strong>RevenuePerformance.tsx</strong> - Revenue performance charts</li>
-                    <li><strong>PickupTrendCalendar.tsx</strong> - Booking trend calendar visualization</li>
-                    <li><strong>CompsetOverview.tsx</strong> - Competitor set overview</li>
-                    <li><strong>CompsetHotels.tsx</strong> - List of competitor hotels</li>
-                    <li><strong>AnimatedAIChat.tsx</strong> - Quick AI chat interface for dashboard</li>
-                    <li><strong>AlertBar.tsx</strong> - System alerts and notifications bar</li>
-                    <li><strong>PropertyDropdown.tsx</strong> - Property selector dropdown</li>
-                    <li><strong>Calendar.tsx</strong> - Calendar component for date selection</li>
-                    <li><strong>AIInsightFeed.tsx</strong> - Feed of AI insights</li>
-                    <li><strong>LiveRateShop.tsx</strong> - Live rate shopping interface</li>
-                </ul>
-            </section>
-
-            <section id="chat-components" class="content-section">
-                <h1>Chat Components</h1>
-                <p>Located in <code>src/components/chat/</code>. Components for the AI chat interface.</p>
-                
-                <h2>Components</h2>
-                <ul>
-                    <li><strong>ChatHeader.tsx</strong> - Chat header with title and actions</li>
-                    <li><strong>ChatSidebar.tsx</strong> - Sidebar showing conversation list</li>
-                    <li><strong>ChatInput.tsx</strong> - Message input component with send button</li>
-                    <li><strong>MessageBubble.tsx</strong> - Individual message bubble component</li>
-                    <li><strong>TypingIndicator.tsx</strong> - Loading/typing indicator for AI responses</li>
-                </ul>
-            </section>
-
-            <section id="onboarding-components" class="content-section">
-                <h1>Onboarding Components</h1>
-                <p>Located in <code>src/components/onboarding/</code>. Step components for the onboarding flow.</p>
-                
-                <h2>Step Components</h2>
-                <ul>
-                    <li><strong>HotelProfileStep.tsx</strong> - Step 1: Hotel name, type, rooms, star rating, use cases</li>
-                    <li><strong>HotelAddressStep.tsx</strong> - Step 2: Address and location</li>
-                    <li><strong>DataSourceStep.tsx</strong> - Step 3: Channel manager selection</li>
-                    <li><strong>TeamAccessStep.tsx</strong> - Step 4: Team member invitation</li>
-                    <li><strong>CompsetSetupStep.tsx</strong> - Step 5: Competitor set configuration</li>
-                    <li><strong>InsightPreferencesStep.tsx</strong> - Step 6: AI insight preferences</li>
-                    <li><strong>PerformanceGoalsStep.tsx</strong> - Step 7: Performance targets</li>
-                    <li><strong>SetupCompleteStep.tsx</strong> - Step 8: Completion confirmation</li>
-                </ul>
-            </section>
-
-            <section id="pricing-components" class="content-section">
-                <h1>Pricing Components</h1>
-                <p>Located in <code>src/components/pricing/</code>. Configuration components for different pricing rule types.</p>
-                
-                <h2>Rule Configuration Components</h2>
-                <ul>
-                    <li><strong>OccupancyBasedConfig.tsx</strong> - Occupancy-based rule configuration with bands</li>
-                    <li><strong>TimeBasedConfig.tsx</strong> - Day-of-week/time-based rule configuration</li>
-                    <li><strong>LengthOfStayConfig.tsx</strong> - Length of stay rule configuration</li>
-                    <li><strong>DemandBasedConfig.tsx</strong> - Demand-based rule configuration</li>
-                    <li><strong>CompetitiveConfig.tsx</strong> - Competitive pricing rule configuration</li>
-                    <li><strong>SeasonalConfig.tsx</strong> - Seasonal rule configuration</li>
-                </ul>
-            </section>
-
-            <section id="ai-insights-components" class="content-section">
-                <h1>AI Insights Components</h1>
-                <p>Located in <code>src/components/ai-insights/</code>. Components for AI-powered insights visualization.</p>
-                
-                <h2>Components</h2>
-                <ul>
-                    <li><strong>AIInsightsHero.tsx</strong> - Hero section for insights page</li>
-                    <li><strong>AIInsightsShimmer.tsx</strong> - Loading shimmer effect</li>
-                    <li><strong>InteractiveActionPlan.tsx</strong> - Interactive action plan with expandable items</li>
-                    <li><strong>InteractiveMetricsDashboard.tsx</strong> - Interactive metrics dashboard with charts</li>
-                </ul>
-            </section>
-
-            <section id="magicui-components" class="content-section">
-                <h1>MagicUI Components</h1>
-                <p>Located in <code>src/components/magicui/</code>. Advanced UI components with animations and effects.</p>
-                
-                <h2>Components</h2>
-                <ul>
-                    <li><strong>animated-beam.tsx</strong> - Animated beam/line effect</li>
-                    <li><strong>animated-list.tsx</strong> - Animated list component</li>
-                    <li><strong>bento-grid.tsx</strong> - Bento grid layout component</li>
-                    <li><strong>box-reveal.tsx</strong> - Box reveal animation component</li>
-                    <li><strong>calendar.tsx</strong> - Enhanced calendar component</li>
-                    <li><strong>globe.tsx</strong> - 3D globe component</li>
-                    <li><strong>hero-video-dialog.tsx</strong> - Video dialog for hero sections</li>
-                    <li><strong>marquee.tsx</strong> - Marquee/scrolling text component</li>
-                    <li><strong>sign-in-flow.tsx</strong> - Sign-in flow component</li>
-                    <li><strong>sign-up-flow.tsx</strong> - Sign-up flow component</li>
-                </ul>
-            </section>
-
-            <section id="other-components" class="content-section">
-                <h1>Other Components</h1>
-                <p>Additional utility and feature components located in <code>src/components/</code>.</p>
-                
-                <h2>Components</h2>
-                <ul>
-                    <li><strong>ProtectedRoute.tsx</strong> - Route protection wrapper component</li>
-                    <li><strong>ErrorBoundary.tsx</strong> - Error boundary for catching React errors</li>
-                    <li><strong>TokenExpirationHandler.tsx</strong> - Handles token expiration and redirects</li>
-                    <li><strong>LoginRedirectIfAuthenticated.tsx</strong> - Redirects authenticated users away from login</li>
-                    <li><strong>AnimatedLogo.tsx</strong> - Animated logo component</li>
-                    <li><strong>LandingHeader.tsx</strong> - Header for landing/marketing pages</li>
-                    <li><strong>HeroSection.tsx</strong> - Hero section for landing page</li>
-                    <li><strong>FeatureSection.tsx</strong> - Feature showcase section</li>
-                    <li><strong>Footer.tsx</strong> - Footer component</li>
-                    <li><strong>ComingSoon.tsx</strong> - Coming soon placeholder component</li>
-                    <li><strong>ROICalculator.tsx</strong> - ROI calculator component</li>
-                    <li><strong>CalendlyWidget.tsx</strong> - Calendly integration widget</li>
-                    <li><strong>EarlyAccessForm.tsx</strong> - Early access signup form</li>
-                    <li><strong>PublicReportFooter.tsx</strong> - Footer for public report sharing</li>
-                </ul>
-            </section>
-
-            <!-- Services Section -->
-            <section id="services-overview" class="content-section">
-                <h1>API Services Overview</h1>
-                <p>All API services are located in <code>src/api/services/</code>. They handle communication with the backend API and provide typed interfaces for data operations.</p>
-                <p><strong>Service Pattern:</strong></p>
-                <ul>
-                    <li>All services use the <code>ApiClient</code> utility for HTTP requests</li>
-                    <li>Services return typed responses with <code>success</code>, <code>code</code>, <code>message</code>, and <code>data</code> fields</li>
-                    <li>Error handling is consistent across all services</li>
-                    <li>Authentication is handled automatically via <code>AuthService.authenticatedFetch</code></li>
-                </ul>
-            </section>
-
-            <section id="auth-service" class="content-section">
-                <h1>Auth Service</h1>
-                <p><strong>Location:</strong> <code>src/api/services/authService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>login(credentials)</code> - User login with email/password</li>
-                    <li><code>signUp(userData)</code> - New user registration</li>
-                    <li><code>storeUserData(userData)</code> - Store user data in localStorage</li>
-                    <li><code>getUserData()</code> - Retrieve stored user data</li>
-                    <li><code>clearUserData()</code> - Clear stored user data</li>
-                    <li><code>validateToken()</code> - Validate authentication token</li>
-                    <li><code>isTokenExpired()</code> - Check if token is expired</li>
-                    <li><code>handleTokenExpiration()</code> - Handle token expiration (redirect to login)</li>
-                    <li><code>authenticatedFetch(url, options)</code> - Fetch with authentication headers</li>
-                </ul>
-            </section>
-
-            <section id="property-service" class="content-section">
-                <h1>Property Service</h1>
-                <p><strong>Location:</strong> <code>src/api/services/propertyService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>getPropertyList()</code> - Get list of user's properties</li>
-                    <li><code>getPropertyDetails(hId)</code> - Get detailed property information</li>
-                    <li><code>addProperty(propertyData)</code> - Add new property</li>
-                    <li><code>updateProperty(hId, propertyData)</code> - Update property details</li>
-                    <li><code>updatePropertyAddress(hId, addressData)</code> - Update property address</li>
-                    <li><code>updatePlatformLinks(hId, linksData)</code> - Update OTA/social media links</li>
-                    <li><code>updateBusinessGoals(hId, goalsData)</code> - Update business goals</li>
-                </ul>
-            </section>
-
-            <section id="dashboard-service" class="content-section">
-                <h1>Dashboard Service</h1>
-                <p><strong>Location:</strong> <code>src/api/services/dashboardService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>getTodaysOverview(hId)</code> - Get today's performance metrics</li>
-                    <li><code>getPerformanceGoals(hId, startDate, endDate)</code> - Get performance goals data</li>
-                </ul>
-            </section>
-
-            <section id="report-service" class="content-section">
-                <h1>Report Service</h1>
-                <p><strong>Location:</strong> <code>src/api/services/reportService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>getPickupReport(hId, date)</code> - Get pickup report (authenticated)</li>
-                    <li><code>getPickupReportPublic(hotelId, date)</code> - Get pickup report (public, no auth)</li>
-                    <li><code>getPaceReport(hId, startDate, endDate)</code> - Get pace report</li>
-                    <li><code>getRevenueDeck(hId, startDate, endDate)</code> - Get revenue deck</li>
-                    <li><code>getMonthEndSummary(hId, startDate, endDate)</code> - Get month-end summary</li>
-                    <li><code>getParityReport(hId, startDate, endDate)</code> - Get parity report</li>
-                    <li><code>getSegmentSourceReports(hId, startDate, endDate)</code> - Get segment/source reports</li>
-                    <li><code>getYearEndReport(hId, startDate, endDate)</code> - Get year-end report</li>
-                    <li><code>getWeeklyPerformanceReport(hId)</code> - Get weekly performance report</li>
-                </ul>
-            </section>
-
-            <section id="chat-service" class="content-section">
-                <h1>Chat Service</h1>
-                <p><strong>Location:</strong> <code>src/api/services/chatService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>sendMessage(hId, conversationId, message)</code> - Send chat message</li>
-                    <li><code>getChatMessages(hId, conversationId, limit, skip)</code> - Get chat messages with pagination</li>
-                    <li><code>createConversation(hId, initialMessage)</code> - Create new conversation</li>
-                    <li><code>getConversations(hId)</code> - Get list of conversations</li>
-                </ul>
-            </section>
-
-            <section id="pricing-services" class="content-section">
-                <h1>Pricing Services</h1>
-                
-                <h2>Rule Service</h2>
-                <p><strong>Location:</strong> <code>src/api/services/ruleService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>getRulesOverview(hId)</code> - Get rules statistics</li>
-                    <li><code>getRules(hId)</code> - Get all pricing rules</li>
-                    <li><code>getRuleById(hId, ruleId)</code> - Get specific rule</li>
-                    <li><code>createRule(hId, ruleData)</code> - Create new pricing rule</li>
-                    <li><code>updateRule(hId, ruleId, ruleType, ruleData)</code> - Update existing rule</li>
-                    <li><code>deleteRule(hId, ruleId, ruleType)</code> - Delete pricing rule</li>
-                </ul>
-
-                <h2>AI Pricing Service</h2>
-                <p><strong>Location:</strong> <code>src/api/services/aiPricingService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>getRateSuggestions(hId, startDate, endDate)</code> - Get AI rate suggestions</li>
-                </ul>
-            </section>
-
-            <section id="other-services" class="content-section">
-                <h1>Other Services</h1>
-                
-                <h2>AI Insights Service</h2>
-                <p><strong>Location:</strong> <code>src/api/services/aiInsightsService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>getInsights(hId)</code> - Get AI insights</li>
-                    <li><code>parseInsights(data)</code> - Parse insights response</li>
-                </ul>
-
-                <h2>Team Service</h2>
-                <p><strong>Location:</strong> <code>src/api/services/teamService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>getTeam()</code> - Get team members</li>
-                    <li><code>addMembers(members)</code> - Add team members</li>
-                </ul>
-
-                <h2>Upload Service</h2>
-                <p><strong>Location:</strong> <code>src/api/services/uploadService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>uploadReservations(hId, cmId, file)</code> - Upload reservation data file</li>
-                </ul>
-
-                <h2>CM Service</h2>
-                <p><strong>Location:</strong> <code>src/api/services/cmService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>getCMList()</code> - Get list of channel managers</li>
-                </ul>
-
-                <h2>Compset Service</h2>
-                <p><strong>Location:</strong> <code>src/api/services/compsetService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>getCompsetList(hId)</code> - Get competitor set list</li>
-                    <li><code>addCompset(hId, compsetData)</code> - Add competitor set</li>
-                </ul>
-
-                <h2>User Preferences Service</h2>
-                <p><strong>Location:</strong> <code>src/api/services/userPreferencesService.ts</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>getUserPreferences()</code> - Get user preferences</li>
-                    <li><code>updateUserPreferences(preferences)</code> - Update user preferences</li>
-                </ul>
-            </section>
-
-            <section id="api-client" class="content-section">
-                <h1>API Client</h1>
-                <p><strong>Location:</strong> <code>src/api/utils/apiClient.ts</code></p>
-                <p><strong>Description:</strong> Centralized HTTP client for API requests. All services use this client.</p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>get&lt;T&gt;(endpoint)</code> - GET request</li>
-                    <li><code>post&lt;T&gt;(endpoint, data)</code> - POST request</li>
-                    <li><code>put&lt;T&gt;(endpoint, data)</code> - PUT request</li>
-                    <li><code>delete&lt;T&gt;(endpoint)</code> - DELETE request</li>
-                </ul>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Automatic authentication header injection</li>
-                    <li>Token expiration handling</li>
-                    <li>Consistent error handling</li>
-                    <li>TypeScript generics for type safety</li>
-                </ul>
-            </section>
-
-            <!-- Contexts Section -->
-            <section id="contexts-overview" class="content-section">
-                <h1>Contexts Overview</h1>
-                <p>React Contexts provide global state management for the application. Located in <code>src/contexts/</code>.</p>
-                <p><strong>Context Pattern:</strong></p>
-                <ul>
-                    <li>Each context has a Provider component that wraps the app</li>
-                    <li>Custom hooks (e.g., <code>useAuth</code>, <code>useProperty</code>) provide easy access</li>
-                    <li>Contexts are initialized in <code>main.tsx</code></li>
-                </ul>
-            </section>
-
-            <section id="auth-context" class="content-section">
-                <h1>Auth Context</h1>
-                <p><strong>Location:</strong> <code>src/contexts/AuthContext.tsx</code></p>
-                <p><strong>Provider:</strong> <code>AuthProvider</code></p>
-                <p><strong>Hook:</strong> <code>useAuth()</code></p>
-                <p><strong>State:</strong></p>
-                <ul>
-                    <li><code>isAuthenticated</code> - Boolean indicating auth status</li>
-                    <li><code>user</code> - User data object</li>
-                    <li><code>loading</code> - Loading state</li>
-                </ul>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>login(data)</code> - Set user data after login</li>
-                    <li><code>signUp(data)</code> - Set user data after signup</li>
-                    <li><code>logout()</code> - Clear user data</li>
-                    <li><code>checkTokenExpiration()</code> - Check and handle token expiration</li>
-                </ul>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Automatic token validation on mount</li>
-                    <li>Periodic token expiration checks (every 5 minutes)</li>
-                    <li>Token refresh on tab visibility change</li>
-                    <li>Persistent user data in localStorage</li>
-                </ul>
-            </section>
-
-            <section id="property-context" class="content-section">
-                <h1>Property Context</h1>
-                <p><strong>Location:</strong> <code>src/contexts/PropertyContext.tsx</code></p>
-                <p><strong>Provider:</strong> <code>PropertyProvider</code></p>
-                <p><strong>Hook:</strong> <code>useProperty()</code></p>
-                <p><strong>State:</strong></p>
-                <ul>
-                    <li><code>selectedProperty</code> - Currently selected property object</li>
-                </ul>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>setSelectedProperty(property)</code> - Set selected property</li>
-                    <li><code>clearSelectedProperty()</code> - Clear selected property</li>
-                </ul>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Automatic property selection from localStorage</li>
-                    <li>Auto-selects first property if none selected</li>
-                    <li>Persistent selection across sessions</li>
-                </ul>
-            </section>
-
-            <section id="pricing-context" class="content-section">
-                <h1>Pricing Context</h1>
-                <p><strong>Location:</strong> <code>src/contexts/PricingContext.tsx</code></p>
-                <p><strong>Provider:</strong> <code>PricingProvider</code></p>
-                <p><strong>Hook:</strong> <code>usePricing()</code></p>
-                <p><strong>Description:</strong> Manages pricing-related state and operations.</p>
-            </section>
-
-            <!-- Routing Section -->
-            <section id="routing-overview" class="content-section">
-                <h1>Routing Overview</h1>
-                <p><strong>Location:</strong> <code>src/router.tsx</code></p>
-                <p>The application uses React Router v7 with <code>createBrowserRouter</code> for route configuration.</p>
-                <p><strong>Route Categories:</strong></p>
-                <ul>
-                    <li><strong>Public Routes:</strong> Home, Login, SignUp, Marketing pages</li>
-                    <li><strong>Protected Routes:</strong> Dashboard, Reports, Pricing, Settings (wrapped in ProtectedRoute)</li>
-                    <li><strong>Public Report Routes:</strong> Shared report links (no auth required)</li>
-                </ul>
-            </section>
-
-            <section id="route-config" class="content-section">
-                <h1>Route Configuration</h1>
-                <p><strong>Route Structure:</strong></p>
-                <pre><code>{
-  path: '/route-path',
-  element: &lt;Component /&gt;,
-  errorElement: &lt;ErrorPage /&gt;
-}</code></pre>
-                <p><strong>Key Routes:</strong></p>
-                <ul>
-                    <li><code>/</code> - Home page</li>
-                    <li><code>/login</code> - Login page</li>
-                    <li><code>/signup</code> - Signup page</li>
-                    <li><code>/onboarding</code> - Onboarding flow</li>
-                    <li><code>/dashboard</code> - Main dashboard</li>
-                    <li><code>/dashboard/chat/:chatID</code> - Chat interface</li>
-                    <li><code>/reports/*</code> - Report pages</li>
-                    <li><code>/pricing/*</code> - Pricing pages</li>
-                    <li><code>/settings</code> - Settings page</li>
-                    <li><code>/team</code> - Team access page</li>
-                    <li><code>/insights</code> - AI insights page</li>
-                </ul>
-            </section>
-
-            <section id="protected-routes" class="content-section">
-                <h1>Protected Routes</h1>
-                <p><strong>Component:</strong> <code>ProtectedRoute.tsx</code></p>
-                <p><strong>Usage:</strong></p>
-                <pre><code>&lt;ProtectedRoute&gt;
-  &lt;Dashboard /&gt;
-&lt;/ProtectedRoute&gt;</code></pre>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Checks authentication status via AuthContext</li>
-                    <li>Shows loading state while checking auth</li>
-                    <li>Redirects to <code>/login</code> if not authenticated</li>
-                    <li>Validates token expiration</li>
-                    <li>Handles token expiration redirects</li>
-                </ul>
-            </section>
-
-            <!-- Types Section -->
-            <section id="types-overview" class="content-section">
-                <h1>Types Overview</h1>
-                <p>TypeScript type definitions are located in <code>src/types/</code>. They provide type safety across the application.</p>
-            </section>
-
-            <section id="chat-types" class="content-section">
-                <h1>Chat Types</h1>
-                <p><strong>Location:</strong> <code>src/types/chat.ts</code></p>
-                <pre><code>export interface Message {
-  id: string;
-  text: string;
-  sender: 'user' | 'ai';
-  timestamp: Date;
-}
-
-export interface ChatCommand {
-  icon: JSX.Element;
-  label: string;
-  description: string;
-  prefix: string;
-}</code></pre>
-            </section>
-
-            <section id="pricing-types" class="content-section">
-                <h1>Pricing Types</h1>
-                <p><strong>Location:</strong> <code>src/types/pricing.ts</code></p>
-                <p><strong>Key Types:</strong></p>
-                <ul>
-                    <li><code>PricingRule</code> - Complete pricing rule object</li>
-                    <li><code>PricingRuleType</code> - Union type of rule types</li>
-                    <li><code>PricingRuleStatus</code> - Rule status ('active' | 'inactive' | 'draft')</li>
-                    <li><code>PricingRateRange</code> - Rate range configuration</li>
-                    <li><code>PricingRuleImpact</code> - Estimated impact of a rule</li>
-                    <li><code>PricingDashboardStats</code> - Dashboard statistics</li>
-                </ul>
-            </section>
-
-            <section id="socket-types" class="content-section">
-                <h1>Socket Types</h1>
-                <p><strong>Location:</strong> <code>src/types/socketResponses.ts</code></p>
-                <p><strong>Description:</strong> Type definitions for Socket.io real-time communication responses.</p>
-            </section>
-
-            <!-- Utilities Section -->
-            <section id="utilities-overview" class="content-section">
-                <h1>Utilities Overview</h1>
-                <p>Utility functions and helpers are located in <code>src/utils/</code> and <code>src/lib/</code>.</p>
-            </section>
-
-            <section id="excel-generator" class="content-section">
-                <h1>Excel Generator</h1>
-                <p><strong>Location:</strong> <code>src/utils/excelGenerator.ts</code></p>
-                <p><strong>Class:</strong> <code>ExcelGenerator</code></p>
-                <p><strong>Methods:</strong></p>
-                <ul>
-                    <li><code>generateAIPricingExcel(rateSuggestions, adjustedRates, hotelName)</code> - Generate Excel file for AI pricing data</li>
-                </ul>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Creates multiple sheets (Summary, Data, Analysis)</li>
-                    <li>Formatted with colors and styling</li>
-                    <li>Includes KPIs and insights</li>
-                    <li>Uses XLSX library</li>
-                </ul>
-            </section>
-
-            <section id="notifications" class="content-section">
-                <h1>Notifications</h1>
-                <p><strong>Location:</strong> <code>src/utils/notifications.mock.ts</code> and <code>src/utils/notifications.conditions.ts</code></p>
-                <p><strong>Description:</strong> Notification system with mock data and condition checking.</p>
-                <p><strong>Files:</strong></p>
-                <ul>
-                    <li><code>notifications.mock.ts</code> - Mock notification data and utilities</li>
-                    <li><code>notifications.conditions.ts</code> - Notification condition logic</li>
-                    <li><code>NOTIFICATIONS_DOCUMENTATION.md</code> - Notification system documentation</li>
-                </ul>
-            </section>
-
-            <section id="lib-utils" class="content-section">
-                <h1>Lib Utils</h1>
-                <p><strong>Location:</strong> <code>src/lib/utils.ts</code></p>
-                <p><strong>Function:</strong></p>
-                <pre><code>export function cn(...inputs: ClassValue[]) {
-  return twMerge(clsx(inputs));
-}</code></pre>
-                <p><strong>Description:</strong> Utility function for merging TailwindCSS classes using <code>clsx</code> and <code>tailwind-merge</code>.</p>
-                <p><strong>Usage:</strong></p>
-                <pre><code>import { cn } from '@/lib/utils';
-
-&lt;div className={cn("base-class", condition && "conditional-class")} /&gt;</code></pre>
-            </section>
-
-            <!-- Styling Section -->
-            <section id="styling-overview" class="content-section">
-                <h1>Styling Overview</h1>
-                <p>The application uses TailwindCSS for styling with custom configuration and global styles.</p>
-                <p><strong>Styling Approach:</strong></p>
-                <ul>
-                    <li><strong>TailwindCSS:</strong> Utility-first CSS framework</li>
-                    <li><strong>Global Styles:</strong> <code>src/style.css</code> for base styles</li>
-                    <li><strong>Component Styles:</strong> Inline Tailwind classes</li>
-                    <li><strong>Dark Theme:</strong> Black/dark gray color scheme</li>
-                </ul>
-            </section>
-
-            <section id="tailwind-config" class="content-section">
-                <h1>Tailwind Configuration</h1>
-                <p><strong>Location:</strong> <code>tailwind.config.js</code></p>
-                <p><strong>Features:</strong></p>
-                <ul>
-                    <li>Custom color palette</li>
-                    <li>Path alias support (<code>@/*</code>)</li>
-                    <li>Animation utilities</li>
-                    <li>Custom spacing and typography</li>
-                </ul>
-            </section>
-
-            <section id="css-structure" class="content-section">
-                <h1>CSS Structure</h1>
-                <p><strong>Global Styles:</strong> <code>src/style.css</code></p>
-                <p><strong>Includes:</strong></p>
-                <ul>
-                    <li>TailwindCSS directives (@tailwind base, components, utilities)</li>
-                    <li>Custom CSS variables</li>
-                    <li>Base element styles</li>
-                    <li>Animation definitions</li>
-                </ul>
-            </section>
-
-            <!-- Best Practices Section -->
-            <section id="coding-standards" class="content-section">
-                <h1>Coding Standards</h1>
-                <h2>Naming Conventions</h2>
-                <ul>
-                    <li><strong>Components:</strong> PascalCase (e.g., <code>Dashboard.tsx</code>)</li>
-                    <li><strong>Functions/Variables:</strong> camelCase (e.g., <code>handleClick</code>)</li>
-                    <li><strong>Constants:</strong> UPPER_SNAKE_CASE (e.g., <code>API_BASE_URL</code>)</li>
-                    <li><strong>Types/Interfaces:</strong> PascalCase (e.g., <code>UserData</code>)</li>
-                </ul>
-
-                <h2>File Organization</h2>
-                <ul>
-                    <li>One component per file</li>
-                    <li>Co-locate related files (component + types + styles)</li>
-                    <li>Use index files for clean imports</li>
-                </ul>
-
-                <h2>Code Style</h2>
-                <ul>
-                    <li>Use TypeScript for type safety</li>
-                    <li>Use functional components with hooks</li>
-                    <li>Use early returns for cleaner code</li>
-                    <li>Extract reusable logic into custom hooks</li>
-                    <li>Use descriptive variable and function names</li>
-                </ul>
-            </section>
-
-            <section id="component-patterns" class="content-section">
-                <h1>Component Patterns</h1>
-                <h2>Component Structure</h2>
-                <pre><code>// 1. Imports
-import React from 'react';
-import { ... } from '@/components/...';
-
-// 2. Types/Interfaces
-interface ComponentProps {
-  // props
-}
-
-// 3. Component
-export const Component: React.FC&lt;ComponentProps&gt; = ({ ... }) => {
-  // 4. State & Hooks
-  const [state, setState] = useState();
-  
-  // 5. Handlers
-  const handleClick = () => { ... };
-  
-  // 6. Effects
-  useEffect(() => { ... }, []);
-  
-  // 7. Render
-  return (
-    // JSX
-  );
-};
-
-export default Component;</code></pre>
-
-                <h2>Best Practices</h2>
-                <ul>
-                    <li>Keep components focused and single-purpose</li>
-                    <li>Extract complex logic into custom hooks</li>
-                    <li>Use TypeScript interfaces for props</li>
-                    <li>Memoize expensive computations</li>
-                    <li>Use React.memo for expensive components</li>
-                    <li>Handle loading and error states</li>
-                </ul>
-            </section>
-
-            <section id="error-handling" class="content-section">
-                <h1>Error Handling</h1>
-                <h2>Error Boundary</h2>
-                <p>Use <code>ErrorBoundary</code> component to catch React errors:</p>
-                <pre><code>&lt;ErrorBoundary&gt;
-  &lt;App /&gt;
-&lt;/ErrorBoundary&gt;</code></pre>
-
-                <h2>API Error Handling</h2>
-                <ul>
-                    <li>All services return consistent error responses</li>
-                    <li>Handle 401 (unauthorized) with token expiration logic</li>
-                    <li>Handle 404 (not found) with user-friendly messages</li>
-                    <li>Handle network errors with retry mechanisms</li>
-                    <li>Display errors using Toast notifications</li>
-                </ul>
-
-                <h2>Form Validation</h2>
-                <ul>
-                    <li>Validate inputs on submit</li>
-                    <li>Show inline error messages</li>
-                    <li>Disable submit button during validation</li>
-                    <li>Use TypeScript for type validation</li>
-                </ul>
-            </section>
-
-            <section id="performance" class="content-section">
-                <h1>Performance</h1>
-                <h2>Optimization Techniques</h2>
-                <ul>
-                    <li><strong>Code Splitting:</strong> Use React.lazy() for route-based splitting</li>
-                    <li><strong>Memoization:</strong> Use useMemo() and useCallback() for expensive operations</li>
-                    <li><strong>Virtual Scrolling:</strong> For long lists (chat messages, reports)</li>
-                    <li><strong>Image Optimization:</strong> Lazy load images, use appropriate formats</li>
-                    <li><strong>Bundle Size:</strong> Tree-shake unused code, use dynamic imports</li>
-                </ul>
-
-                <h2>Loading States</h2>
-                <ul>
-                    <li>Show loading indicators for async operations</li>
-                    <li>Use skeleton screens for better UX</li>
-                    <li>Implement pagination for large datasets</li>
-                    <li>Cache API responses when appropriate</li>
-                </ul>
-
-                <h2>Monitoring</h2>
-                <ul>
-                    <li>Monitor bundle size with build tools</li>
-                    <li>Use React DevTools Profiler</li>
-                    <li>Monitor API response times</li>
-                    <li>Track error rates and user feedback</li>
-                </ul>
-            </section>
-
-            <!-- Backend Getting Started Section -->
-            <section id="backend-overview" class="content-section">
+             <!-- Backend Getting Started Section -->
+             <section id="backend-overview" class="content-section">
                 <h1>Backend Overview</h1>
                 <p>The <strong>KnowMyHotel Backend</strong> is a Node.js/Express.js REST API server that powers the entire platform. It handles authentication, data management, AI agent interactions, report generation, and real-time communication via WebSockets.</p>
                 
@@ -1660,16 +282,23 @@ SENDGRID_API_KEY=your-sendgrid-key</code></pre>
 │   ├── dynamicRates/           # Dynamic pricing controllers
 │   │   └── dynamicRateRule/    # Pricing rule CRUD operations
 │   ├── internal/               # Internal/admin controllers
+│   │   └── socialMedia/        # Social media ingestion & mapping
 │   ├── onboarding/             # User onboarding controllers
 │   │   └── team/               # Team management
 │   ├── performanceGoals/       # Performance goals controllers
 │   ├── property/               # Property management controllers
+│   │   └── socialMedia/        # Property social media setup & campaigns
 │   ├── rateshop/               # Rate shopping controllers
 │   ├── reports/                # Report generation controllers
+│   │   ├── revenueReports/     # Revenue / pickup / pace reports
+│   │   ├── socialMediaReports/ # Social media analytics reports
 │   │   ├── admin/              # Admin report operations
-│   │   ├── publicReport/       # Public report endpoints
+│   │   ├── publicReports/      # Public report endpoints
 │   │   └── reportExcelFormat/  # Excel report formatters
 │   ├── scheduler/              # Cron job controllers
+│   │   ├── revenueReport/      # Scheduled revenue reports
+│   │   ├── socialMedia/        # Scheduled social media jobs
+│   │   └── socialMediaReport/  # Scheduled social media reports
 │   └── settings/               # Settings controllers
 ├── helper/                     # Helper functions
 │   ├── helperFunc.js           # General helper functions
@@ -1679,7 +308,8 @@ SENDGRID_API_KEY=your-sendgrid-key</code></pre>
 │   └── custom.js               # Custom middleware
 ├── models/                     # Mongoose models
 │   ├── dynamicRates/           # Dynamic rate models
-│   └── ota/                    # OTA-related models
+│   ├── ota/                    # OTA-related models
+│   └── socialMedia/            # Social media analytics models
 ├── routes/                     # Express route definitions
 ├── utils/                      # Utility functions
 │   ├── imageUpload.js          # Image upload utilities
@@ -1909,6 +539,23 @@ export default route;</code></pre>
                 </ul>
             </section>
 
+            <section id="social-media-routes" class="content-section">
+                <h1>Social Media Routes</h1>
+                <p><strong>Location:</strong> <code>routes/socialMedia.js</code></p>
+                <p><strong>Base Path:</strong> <code>/api/property/socialMedia</code> (nested under property routes)</p>
+                
+                <h2>Endpoints</h2>
+                <ul>
+                    <li><code>POST /api/property/socialMedia/addMedia</code> - Add social media configuration for a property (protected)</li>
+                    <li><code>PATCH /api/property/socialMedia/updateMedia</code> - Update social media configuration (protected)</li>
+                    <li><code>DELETE /api/property/socialMedia/deleteMedia</code> - Remove social media configuration (protected)</li>
+                    <li><code>GET /api/property/socialMedia/getMedia/:hId</code> - Get social media configuration for a property (protected)</li>
+                    <li><code>POST /api/property/socialMedia/addCampaign</code> - Add social media campaign configuration (protected)</li>
+                    <li><code>PATCH /api/property/socialMedia/updateCampaign</code> - Update social media campaign (protected)</li>
+                    <li><code>GET /api/property/socialMedia/getCampaign/:hId</code> - Get campaigns configured for a property (protected)</li>
+                </ul>
+            </section>
+
             <section id="setting-routes" class="content-section">
                 <h1>Setting Routes</h1>
                 <p><strong>Location:</strong> <code>routes/settingRoutes.js</code></p>
@@ -1981,6 +628,37 @@ export default route;</code></pre>
                     <li><strong>getLinks.js</strong> - Get verified OTA links</li>
                     <li><strong>getHotelDetailsViaLink.js</strong> - Scrape hotel details from OTA</li>
                     <li><strong>updatePropertyStage.js</strong> - Update onboarding stage</li>
+                    <li><strong>socialMedia/addSocialMedia.js</strong> - Add social media configuration for a property</li>
+                    <li><strong>socialMedia/updateSociaMedia.js</strong> - Update social media configuration</li>
+                    <li><strong>socialMedia/deleteSocialMedia.js</strong> - Delete social media configuration</li>
+                    <li><strong>socialMedia/getSocialMedia.js</strong> - Get social media configuration for a property</li>
+                    <li><strong>socialMedia/campaign/addCampaign.js</strong> - Add social media campaign</li>
+                    <li><strong>socialMedia/campaign/updateCampaign.js</strong> - Update social media campaign</li>
+                    <li><strong>socialMedia/campaign/getCampaign.js</strong> - Get campaigns configured for a property</li>
+                </ul>
+            </section>
+
+            <section id="social-media-controllers" class="content-section">
+                <h1>Social Media Controllers</h1>
+                <p><strong>Location:</strong> <code>controllers/internal/socialMedia/</code> and <code>controllers/reports/socialMediaReports/</code></p>
+                
+                <h2>Internal Social Media Controllers</h2>
+                <p><strong>Location:</strong> <code>controllers/internal/socialMedia/</code></p>
+                <ul>
+                    <li><strong>addFbData.js</strong> - Ingest organic Facebook page data</li>
+                    <li><strong>addFbAdsData.js</strong> - Ingest Facebook Ads data</li>
+                    <li><strong>addInstaData.js</strong> - Ingest Instagram data</li>
+                    <li><strong>addTwitterData.js</strong> - Ingest Twitter/X data</li>
+                    <li><strong>dataExtraction/*.js</strong> - Helpers for fetching and transforming raw social feeds</li>
+                </ul>
+
+                <h2>Social Media Report Controllers</h2>
+                <p><strong>Location:</strong> <code>controllers/reports/socialMediaReports/</code></p>
+                <ul>
+                    <li><strong>contentPerformance.js</strong> - Content performance summary across channels</li>
+                    <li><strong>competitorBenchmark.js</strong> - Competitor benchmark report</li>
+                    <li><strong>fbAdsReport.js</strong> - Facebook Ads performance report</li>
+                    <li><strong>reportSchedulerFunc/*.js</strong> - Helpers used by scheduled social media reports</li>
                 </ul>
             </section>
 
@@ -2114,15 +792,33 @@ export default route;</code></pre>
 
             <section id="scheduler-controllers" class="content-section">
                 <h1>Scheduler Controllers</h1>
-                <p><strong>Location:</strong> <code>controllers/scheduler/</code></p>
-                <p>These controllers are executed by cron jobs for automated tasks.</p>
+                <p><strong>Location:</strong> <code>controllers/scheduler/</code> and subfolders.</p>
+                <p>These controllers are executed by cron jobs for automated tasks (revenue reports, dynamic rates, social media, and more).</p>
                 
-                <h2>Key Controllers</h2>
+                <h2>Core Scheduler</h2>
                 <ul>
-                    <li><strong>cronJob.js</strong> - Main cron job scheduler</li>
+                    <li><strong>cronJob.js</strong> - Main cron job scheduler that wires and triggers all scheduled tasks</li>
+                    <li><strong>dynamicRates.js</strong> - Periodic execution of dynamic pricing rules</li>
+                    <li><strong>dynamicRatesReport.js</strong> - Scheduled generation of dynamic rate reports</li>
+                    <li><strong>nuvonRateReport.js</strong> - Scheduled Nuvon rate report generation</li>
+                    <li><strong>socialMedia.js</strong> - Entry point for scheduled social media data pulling and reporting</li>
+                </ul>
+
+                <h2>Revenue Report Schedulers</h2>
+                <p><strong>Location:</strong> <code>controllers/scheduler/revenueReport/</code></p>
+                <ul>
                     <li><strong>pickUp.js</strong> - Daily pickup report generation</li>
-                    <li><strong>weeklyReport.js</strong> - Weekly report generation</li>
-                    <li><strong>dynamicRates.js</strong> - Dynamic rate rule execution</li>
+                    <li><strong>weeklyReport.js</strong> - Weekly revenue report generation</li>
+                    <li><strong>monthEndReport.js</strong> - Month-end revenue report generation</li>
+                </ul>
+
+                <h2>Social Media Report Schedulers</h2>
+                <p><strong>Location:</strong> <code>controllers/scheduler/socialMediaReport/</code></p>
+                <ul>
+                    <li><strong>contentPerformance.js</strong> - Scheduled content performance report</li>
+                    <li><strong>cmpBenchmark.js</strong> - Scheduled competitor benchmark report</li>
+                    <li><strong>fbAdsReport.js</strong> - Scheduled Facebook Ads performance report</li>
+                    <li><strong>socialMediaPerformanceReport.js</strong> - Consolidated social media performance report</li>
                 </ul>
             </section>
 
@@ -2196,6 +892,22 @@ export default route;</code></pre>
                 <ul>
                     <li><strong>dynamicRateRulesModel.js</strong> - Pricing rule definitions</li>
                     <li><strong>dynamicRates.js</strong> - Applied rate data</li>
+                </ul>
+            </section>
+
+            <section id="social-media-models" class="content-section">
+                <h1>Social Media Models</h1>
+                <p><strong>Location:</strong> <code>models/socialMedia/</code></p>
+                
+                <h2>Models</h2>
+                <ul>
+                    <li><strong>facebookAccountInfo.js</strong> - Facebook page account metadata</li>
+                    <li><strong>facebookPostModel.js</strong> - Facebook post content & metrics</li>
+                    <li><strong>fbAds.js</strong> - Facebook Ads campaign and performance data</li>
+                    <li><strong>instagramAccountInfo.js</strong> - Instagram account metadata</li>
+                    <li><strong>instagramPost.js</strong> - Instagram post content & metrics</li>
+                    <li><strong>twitter.js</strong> - Twitter/X account and post data</li>
+                    <li><strong>campaign.js</strong> - Cross-channel campaign configuration and metrics</li>
                 </ul>
             </section>
 
@@ -2356,6 +1068,7 @@ MONGODB_URI=mongodb+srv://user:password@cluster.mongodb.net/knowmyhotel</code></
         </div>
     </main>
 
-    <script src="script.js"></script>
+    <script src="../script.js"></script>
 </body>
 </html>
+
